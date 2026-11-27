@@ -18,10 +18,10 @@ Here are some ideas to get you started:
 </p>
 
 ## Olá, somos a QO Logic 👋
-Software e SaaS de gestão para construção civil, direto de Teresina/PI.
+Software e SaaS de gestão inicialmente voltado para construção civil, direto de Teresina/PI.
 
-**QO Logic Habitar**: construtoras, imobiliárias, correspondentes bancários e corretagem em um só lugar.
-Obras · Financeiro · RH · Notas Fiscais · Estoque · Fornecedores · Qualidade · Pós-venda · CRM
+**QO Logic Habitar**: 
+Obras · Financeiro · RH · Notas Fiscais · Estoque · Fornecedores/Terceirizados · Registros Tecnicos
 
 ### 🛠️ Stack
 ![React](https://img.shields.io/badge/React-0c1a3a?logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-0c1a3a?logo=typescript) ![Python](https://img.shields.io/badge/FastAPI-0c1a3a?logo=fastapi) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0c1a3a?logo=postgresql)
